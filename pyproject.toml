@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcctl"
+version = "0.1.0"
+description = "Switch Minecraft worlds, versions and settings on the kilenflex k3s cluster, and push single-player worlds to it"
+requires-python = ">=3.11"
+dependencies = ["kubernetes", "boto3", "cryptography"]
+
+[project.scripts]
+mcctl = "mcctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# The passphrase-sealed push token (mcctl login).
+[tool.setuptools.package-data]
+mcctl = ["data/*.enc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

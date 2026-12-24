@@ -1,0 +1,13 @@
+{
+  "ciphertext": "4HB706NZg+efXZWErBHGW3buomiIRgk8F7igpH+lHKYHv1nMT0cSLAjNlNcaIXCqbOdqV/7A/rKliKBveeZoLpGYpXiFoo+z0H3K0OqVeaoWotNsBk2AI+oqGcCvO/CSvmuveV9wETeIkjN11TA5x2bES1rN+xyfReeLRAbTAOVw2FpfdUn/qZKwshX7bT5tFsD/un5w1S14jiWjXvFRSOkuaw5XYsNOVWFEOaxLPPLEY5qBJIX2xMObNNTVkVBZQGYoqINtvBtpRmPDZlpyH3VJpYDqzVvvR9IE8s4meipXTE9ATjpZoUjHlVHRN1eo207pD1ROfIn+of3La/tuqRMqg04/i090hoMUptlIzPRqEI6Lc8J5ynR5i358WR/yNoDRlLs=",
+  "format": "mcctl-sealed/1",
+  "kdf": {
+    "n": 131072,
+    "name": "scrypt",
+    "p": 1,
+    "r": 8
+  },
+  "nonce": "nl74CzaUSDiUpD+q",
+  "salt": "lL/8rLn9o/AVlqSdOcrTHg==",
+  "token_id": "20261223T002326Z"
+}
